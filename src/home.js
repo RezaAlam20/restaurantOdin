@@ -1,24 +1,65 @@
-
+import bgimage from "./images/image.jpg"
 
 
 export function homepage(){ 
+
+
     const content = document.querySelector("#content")
 
-    const paragraph = document.createElement("p")
+    const imageContainer = document.createElement("div")
+    imageContainer.classList.add("imgContainer")
+    content.appendChild(imageContainer)
 
-    content.appendChild(paragraph)
-    paragraph.textContent = `Tucked away on a quiet corner of the city, The Golden Fork isn’t the kind of place you find by accident—you’re usually sent there by someone who can’t stop talking about it. The scent hits you first: a mix of fresh herbs, sizzling butter, and something slightly smoky from the open kitchen. The walls are lined with old photos, mismatched chairs, and candles that have seen better days, but somehow it all feels perfectly intentional.
+    const textdiv = document.createElement("div")
+    imageContainer.appendChild(textdiv)
+    textdiv.classList.add("textdiv")
+    textdiv.textContent = `The Golden Fork
+Modern European Dining`
 
-    The menu changes every week depending on what’s fresh from the local farms, but there’s one dish that never leaves—their slow-braised lamb with garlic mash and lemon thyme jus. The chef, a quiet guy named Marco, spends more time talking to the farmers than the guests, but his food speaks plenty.
 
-    By the time dessert rolls around—warm fig tart with vanilla cream—you’re already planning your next visit. It’s the kind of place that makes you forget time, where even the clinking of glasses feels like part of the music.`
+
+    const img = document.createElement("img")
+    img.src = bgimage 
+    img.classList.add("bgimage")
+    imageContainer.appendChild(img)
+
+    const storyDiv  = document.createElement("div")
+    content.appendChild(storyDiv)
+    storyDiv.classList.add("storyDiv")
+
+    const h1 = document.createElement("h1")
+    storyDiv.appendChild(h1)
+    h1.textContent =  "Our Story"
+    h1.classList.add("h1")
+
+    const h2 = document.createElement("h2")
+    storyDiv.appendChild(h2)
+    h2.textContent = "A Quiet Corner of the City"
+    h2.classList.add("h2")
+
+
+    const lead = document.createElement("p")
+    storyDiv.appendChild(lead)
+    lead.textContent = "You don’t stumble upon The Golden Fork — you’re sent by someone who can’t stop talking about it."
+    
+    const pbody = document.createElement("p")
+    storyDiv.appendChild(pbody)
+    pbody.classList.add("pbody")
+    pbody.textContent = `From the scent of herbs and butter to the candlelight that dances off mismatched chairs, everything feels perfectly deliberate. Each week the menu changes with whatever’s freshest from the local farms, but our slow-braised lamb never leaves.
+
+Chef Marco spends more time with the farmers than the guests, yet his food speaks for him — dishes that linger in your memory long after dessert.`
+    
+    const quoteTxt = document.createElement("p")
+    storyDiv.appendChild(quoteTxt)
+    quoteTxt.textContent =  "“The kind of place that makes you forget time.”"
+    quoteTxt.classList.add("quoteTxt")
 
 
 
 }
 
 
-
+    
 
 
 
