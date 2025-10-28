@@ -1,0 +1,18 @@
+@font-face {
+    font-family: 'Rouge Script';
+    src: url('RougeScript-Regular.woff2') format('woff2'),
+        url('RougeScript-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Story Script';
+    src: url('StoryScript-Regular.woff2') format('woff2'),
+        url('StoryScript-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
