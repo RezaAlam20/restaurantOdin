@@ -1,3 +1,16 @@
+:root  {
+    --red : #7B1E26; 
+    --gold : #D9A441 ; 
+    --gray : #2E2E2E ; 
+    --cream : #F4EFEA ; 
+    --white : #F8F5F0 ; 
+    --lightgray : #6F6F6F ;
+
+
+
+}
+
+
 * { 
     margin: 0;
     padding: 0;
@@ -20,7 +33,7 @@
 body { 
     width: 100vw;
     height: 100rem; 
-    background-color: #F4EFEA;
+    background-color: var(--cream);
     color: #333333;
     display: grid; 
     grid-template-rows: 1fr 20fr;
@@ -30,7 +43,7 @@ body {
 header { 
     grid-row: 1/2;
     padding: 20px;
-    background-color: #7B1E26;
+    background-color: var(--red);
     display:  flex ; 
     justify-content:  center ; 
     align-items: flex-end ;
@@ -48,23 +61,23 @@ header {
 
 
 .food { 
-    background-color: #7B1E26;
+    background-color: var(--red);
     width: 400px ;
     aspect-ratio: 1/1;
     min-width: 300px;
-    border: 4px solid #D9A441;
+    border: 4px solid var(--gold);
     border-radius: 10px;
     
 }
 
 nav{ 
-    background-color: #F8F5F0;
+    background-color: var(--white);
     width:  500px;
     display: flex;
     justify-content: space-evenly;
     padding: 20px;
     border-radius: 2rem;
-    border: 4px solid #D4AF37;
+    border: 4px solid var(--gold);
 }
 
 nav > button {  
@@ -76,7 +89,7 @@ nav > button {
 .footer{ 
     width: 100%;
 
-    background-color: #2B2B2B;
+    background-color: var(--gray);
     color: #F3F3F3;
     text-align: center;
 
@@ -115,7 +128,7 @@ nav > button {
     position: absolute;
     font-size: clamp(4rem , 7rem , 10rem);
     z-index: 1;
-    color: #FDFBF9;
+    color: var(--white);
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
     font-weight: 600; 
     width: 100%;
@@ -134,10 +147,8 @@ nav > button {
 .storyDiv { 
     width: 100%;
     height:  auto;
-    padding-left: 100px;
-    padding-right: 100px;
-    border-top: 2px solid  #D4AF37;
-    padding-top:  20px;
+    grid-column: 1/2;
+    grid-row: 1/2;
 
     
 
@@ -147,20 +158,20 @@ nav > button {
     text-transform: uppercase;
     font-variant: small-caps;
     font-size: 0.9em;
-    color : #7A001C;
+    color : var(--red);
     letter-spacing: 2px;
     font-weight: 600;
     margin-bottom: 0.5rem;
 }
 
 .h2 { 
-    color:  #2E2E2E;
+    color:  gray;
 }
 
 .pbody { 
      max-width: 70ch;
      line-height:  1.8 ;
-     color:  #6F6F6F;
+     color:  var(--lightgray);
 
 }
 
@@ -168,7 +179,67 @@ nav > button {
     position:  relative ;
     left:  200px;
     top: 50px;
-    color: #2E2E2E;
+    color: var(--gray);
 }
+.chef { 
+    width:  500px  ;
+    height:  auto;
+    border: 2px solid var(--gold) ;
+    font-style: italic;
+    line-height: 1.8;
+    padding:  20px;
+    border-radius: 20px;
+    grid-column: 3/4;
+    background-color: var(--red);
+    color: gold;
+
+}
+.chef > img { 
+    border-radius: 20px;
+}
+img { 
+    width:  100%;
+}
+
+
+.mainContainer { 
+    border-top: 2px solid  var(--gold);
+    display: grid;
+    grid-template-columns: 2fr 4fr 1fr;
+    width: 100%;
+    padding-left: 5vw;
+    padding-right: 5vw;
+    padding-top: 20px;
+
+}
+
+
+button { 
+    font-family:'Story Script' ;
+}
+
+.preMenu { 
+
+    width:  80%;
+    border: 2px solid var(--gold) ;
+    grid-column: 2/3;
+    justify-self: center;
+    border-radius: 20px;
+    background-color: var(--red);
+    color: gold;
+    display: flex;
+    flex-wrap: wrap;
+
+
+}
+
+.dish { 
+    width: 40%;
+    border: 2px solid black;
+
+}
+
+
+
 
 
