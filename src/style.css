@@ -1,8 +1,22 @@
 * { 
     margin: 0;
     padding: 0;
+    box-sizing:  border-box ;
 }
-
+@font-face {
+  font-family: 'Rouge Script';
+  font-style: normal;
+  font-weight: 400;
+  src: url('./fonts/RougeScript-Regular.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Story Script';
+  font-style: normal;
+  font-weight: 400;
+  src: url('./fonts/StoryScript-Regular.woff2') format('woff2');
+  font-display: swap;
+}
 body { 
     width: 100vw;
     height: 100rem; 
@@ -10,6 +24,7 @@ body {
     color: #333333;
     display: grid; 
     grid-template-rows: 1fr 20fr;
+    font-family: 'Story Script';
 
 }
 header { 
@@ -49,7 +64,7 @@ nav{
     justify-content: space-evenly;
     padding: 20px;
     border-radius: 2rem;
-    border: 2px solid #7A8C53;
+    border: 4px solid #D4AF37;
 }
 
 nav > button {  
@@ -79,12 +94,81 @@ nav > button {
 }
 
 .bgimage { 
-    width: 100vw;
+    width:  100%;
+    height:  100%;
+    object-fit: cover;
+    position: relative;
+    z-index: 0;
+    
 
 }
+.imgContainer  { 
+    width:  100%;
+    height: 80vh;
+    position: relative;
 
+
+
+
+}
+.textdiv { 
+    position: absolute;
+    font-size: clamp(4rem , 7rem , 10rem);
+    z-index: 1;
+    color: #FDFBF9;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    font-weight: 600; 
+    width: 100%;
+    text-align: center;
+    top: 20%;
+    font-family: 'Rouge Script';
+
+    
+}
 .food > img {
     height: 80%;
     width: 100%;
 
 }
+
+.storyDiv { 
+    width: 100%;
+    height:  auto;
+    padding-left: 100px;
+    padding-right: 100px;
+    border-top: 2px solid  #D4AF37;
+    padding-top:  20px;
+
+    
+
+}
+
+.h1 { 
+    text-transform: uppercase;
+    font-variant: small-caps;
+    font-size: 0.9em;
+    color : #7A001C;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.h2 { 
+    color:  #2E2E2E;
+}
+
+.pbody { 
+     max-width: 70ch;
+     line-height:  1.8 ;
+     color:  #6F6F6F;
+
+}
+
+.quoteTxt  { 
+    position:  relative ;
+    left:  200px;
+    top: 50px;
+    color: #2E2E2E;
+}
+
+
