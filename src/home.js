@@ -1,10 +1,14 @@
 import bgimage from "./images/image.jpg"
+import chef from "./images/chef.jpg"
 
 
+const content = document.querySelector("#content")
 export function homepage(){ 
+    hero()
+    storys()
+}
 
-
-    const content = document.querySelector("#content")
+function hero(){  
 
     const imageContainer = document.createElement("div")
     imageContainer.classList.add("imgContainer")
@@ -23,8 +27,45 @@ Modern European Dining`
     img.classList.add("bgimage")
     imageContainer.appendChild(img)
 
+
+
+
+}
+
+
+function storys()  { 
+    const mainContainer  = document.createElement("div")
+    mainContainer.classList.add("mainContainer")
+
+
+    const preMenu = document.createElement("div")
+    mainContainer.append(preMenu)
+    preMenu.classList.add("preMenu")
+    for(let i = 0 ; i < 4 ; i++) { 
+        let dish = document.createElement("div")
+        dish.classList.add(`dish${i}`)
+        dish.classList.add("dish")
+        preMenu.appendChild(dish)
+        
+
+    }
+
+    const chefStr = document.createElement("div")
+    mainContainer.append(chefStr)
+    chefStr.classList.add("chef")
+    const chefimg  = document.createElement("img")
+    chefStr.appendChild(chefimg) 
+    chefimg.src = chef
+    const chefTxt = document.createElement("p")
+    chefStr.appendChild(chefTxt)
+    chefTxt.textContent = `“Cooking is a conversation — between the farmer, the flame, and the guest at the table.”
+Every dish begins long before service starts. From early mornings at the market to the final drizzle of sauce, Chef Marco treats each plate as a small story worth remembering.`
+
+
+    content.append(mainContainer)
     const storyDiv  = document.createElement("div")
-    content.appendChild(storyDiv)
+    mainContainer.append(storyDiv)
+
     storyDiv.classList.add("storyDiv")
 
     const h1 = document.createElement("h1")
@@ -53,6 +94,9 @@ Chef Marco spends more time with the farmers than the guests, yet his food speak
     storyDiv.appendChild(quoteTxt)
     quoteTxt.textContent =  "“The kind of place that makes you forget time.”"
     quoteTxt.classList.add("quoteTxt")
+
+
+
 
 
 
