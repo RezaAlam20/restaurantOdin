@@ -12,13 +12,18 @@ let foods = [pasta , duck , beef , ribs , scallops , lobster]
 export function menuPage() { 
     const content = document.querySelector("#content")
 
+   const imageContainer = document.createElement("div")
+    imageContainer.classList.add("imgContainer")
+    content.appendChild(imageContainer)
+
+
+
+
 
     const img = document.createElement("img")
     img.src = bgimage 
     img.classList.add("bgimage")
-    content.appendChild(img)
-
-
+    imageContainer.appendChild(img)
 
 
     const foodContainer = document.createElement("div")
