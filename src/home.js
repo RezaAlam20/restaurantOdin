@@ -1,6 +1,13 @@
 import bgimage from "./images/image.jpg"
 import chef from "./images/chef.jpg"
 
+import beef from "./images/beef.jpeg"
+import ribs from "./images/ribs.jpeg"
+import scallops from "./images/scallops.jpg"
+import lobster from "./images/lobster.jpeg"
+
+let foods = [beef , ribs ,scallops , lobster ]
+
 
 const content = document.querySelector("#content")
 export function homepage(){ 
@@ -43,12 +50,34 @@ function storys()  {
     preMenu.classList.add("preMenu")
     for(let i = 0 ; i < 4 ; i++) { 
         let dish = document.createElement("div")
+        let dishFood = document.createElement("img")
         dish.classList.add(`dish${i}`)
+        dish.appendChild(dishFood)
+        dishFood.src = foods[i]
         dish.classList.add("dish")
+        let someTxt = document.createElement("div")
+        dish.appendChild(someTxt)
         preMenu.appendChild(dish)
         
 
     }
+
+
+    const menuCta = document.createElement("button")
+    preMenu.appendChild(menuCta)
+    menuCta.textContent = "click for full menu"
+    menuCta.classList.add("menuButton");
+
+
+    const footer = document.createElement("div")
+    content.appendChild(footer)
+    footer.classList.add("footer")
+    footer.textContent = "made by RezaAlam20"
+
+
+
+
+
 
     const chefStr = document.createElement("div")
     mainContainer.append(chefStr)
