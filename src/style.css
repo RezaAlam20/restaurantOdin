@@ -32,11 +32,12 @@
 }
 body { 
     width: 100vw;
-    height: 100rem; 
+    height: auto;
+    min-height: 100vh;
     background-color: var(--cream);
     color: #333333;
     display: grid; 
-    grid-template-rows: 1fr 20fr;
+    grid-template-rows: auto 1fr auto;
     font-family: 'Story Script';
 
 }
@@ -52,7 +53,7 @@ header {
 #content { 
     height: 100%;
     display: grid;
-    grid-template-rows: 5fr 3fr 50px;
+    grid-template-rows: auto auto ;
     gap: 20px;
 
 
@@ -176,9 +177,9 @@ nav > button {
 }
 
 .quoteTxt  { 
-    position:  relative ;
-    left:  200px;
-    top: 50px;
+    margin-top: 20px;
+    margin-left: 120px;
+
     color: var(--gray);
 }
 .chef { 
@@ -203,6 +204,7 @@ img {
 
 
 .mainContainer { 
+    grid-row: 2/3;
     border-top: 2px solid  var(--gold);
     display: grid;
     grid-template-columns: 2fr 4fr 1fr;
@@ -221,25 +223,78 @@ button {
 .preMenu { 
 
     width:  80%;
+    min-width:inherit;
     border: 2px solid var(--gold) ;
     grid-column: 2/3;
     justify-self: center;
     border-radius: 20px;
     background-color: var(--red);
     color: gold;
-    display: flex;
-    flex-wrap: wrap;
-
+    display: grid;
+    grid-template-rows: auto auto auto;
 
 }
-
+.dish1 { 
+    grid-row: 1/2;
+}
+.dish2 { 
+    grid-row: 1/2;
+}
+.dish3 { 
+    grid-row: 2/3;
+}
+.dish4 { 
+    grid-row: 2/3;
+}
 .dish { 
-    width: 40%;
-    border: 2px solid black;
+    width: 80%;
+    border: 2px solid var(--gold);
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+
+}
+.dish > div  { 
+    background-color:  var(--gold);
+    height: 10%;
+    width: 100%;
+
 
 }
 
+.dish > img { 
+    width:  100%;
+    height: 90%;
+    aspect-ratio:  4/3;
+}
+
+::selection { 
+    background-color: olive;
+}
 
 
+.menuButton {
+    grid-row: 3/4;
+    justify-self: center;
+    grid-column: 1/3;      
+    width: 80%;  
+    margin: 10px;
+  margin-top: 1rem;            
+  background-color: var(--gold);
+  color: var(--red);
+  border: 2px solid var(--gold);
+  border-radius: 1rem;
+  padding: 0.6rem 1.4rem;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
 
+}
 
+.menuButton:hover {
+  background-color: var(--red);
+  color: var(--gold);
+  border-color: var(--gold);
+  transform: scale(1.05);
+}
