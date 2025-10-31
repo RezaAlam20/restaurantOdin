@@ -82,9 +82,17 @@ nav{
 }
 
 nav > button {  
+    background-color: var(--cream);
+    color: var(--red);
+    border: 2px solid var(--gold);
     width: 7rem;
     height: 2.5rem;
     border-radius: 20px;
+}
+
+nav > button:hover { 
+    background-color: var(--red);
+    color: var(--gold);
 }
 
 .footer{ 
@@ -338,7 +346,7 @@ button {
 #content.aboutPage { 
     display: grid;
     grid-template-columns: auto auto;
-    grid-template-rows: auto auto;
+    grid-template-rows: auto min-content min-content;
 
 
 }
@@ -346,25 +354,47 @@ button {
 
 #content.aboutPage h1 { 
     font-size: 30px;
+    
+
 }
 
 
 .aboutText { 
-
+    font-size: 1.05rem;
     grid-column: 1/2;
     padding: 20px;
+    max-width: 70ch;
+    line-height: 1.65;
+    padding-left: 100px;
+
     
 }
 .chefsNote { 
-
+    font-size: 1.05rem;
     grid-column: 2/3;
     padding: 20px;
+    max-width: 70ch;
+    line-height: 1.65;
 
 }
 .contactInfo  {
-
+    width: 100%;
     grid-column: 1/3;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    padding-top: 20px;
+    padding-bottom: 20px;
 
+
+
+
+}
+.contactInfo > div  {
+    max-width: 60ch;
 }
 
 
+#content.aboutPage .footer { 
+    grid-column: 1/3;
+}
