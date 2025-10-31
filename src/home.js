@@ -11,10 +11,11 @@ let foods = [beef , ribs ,scallops , lobster ]
 
 const content = document.querySelector("#content")
 
-content.className = ""
-content.classList.add("homepage")
+
 
 export function homepage(){ 
+    content.className = ""
+    content.classList.add("homepage")
     hero()
     const menutCta  = storys()
     return menutCta 
