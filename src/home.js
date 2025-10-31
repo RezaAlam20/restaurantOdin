@@ -10,9 +10,14 @@ let foods = [beef , ribs ,scallops , lobster ]
 
 
 const content = document.querySelector("#content")
+
+content.className = ""
+content.classList.add("homepage")
+
 export function homepage(){ 
     hero()
-    storys()
+    const menutCta  = storys()
+    return menutCta 
 }
 
 function hero(){  
@@ -69,11 +74,6 @@ function storys()  {
     menuCta.classList.add("menuButton");
 
 
-    const footer = document.createElement("div")
-    content.appendChild(footer)
-    footer.classList.add("footer")
-    footer.textContent = "made by RezaAlam20"
-
 
 
 
@@ -125,11 +125,19 @@ Chef Marco spends more time with the farmers than the guests, yet his food speak
     quoteTxt.classList.add("quoteTxt")
 
 
+    const footer = document.createElement("div")
+    content.appendChild(footer)
+    footer.classList.add("footer")
+    footer.textContent = "made by RezaAlam20"
 
 
 
+
+    return menuCta
 
 }
+
+
 
 
     
