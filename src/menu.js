@@ -1,10 +1,10 @@
 import bgimage from "./images/image.jpg"
-import pasta from  "./images/pasta.jpeg"
+import pasta from  "./images/pasta.jpg"
 import duck from "./images/duck.jpg"
-import beef from "./images/beef.jpeg"
-import ribs from "./images/ribs.jpeg"
+import beef from "./images/beef.jpg"
+import ribs from "./images/ribs.jpg"
 import scallops from "./images/scallops.jpg"
-import lobster from "./images/lobster.jpeg"
+import lobster from "./images/lobster.jpg"
 
 
 let foods = [pasta , duck , beef , ribs , scallops , lobster]
