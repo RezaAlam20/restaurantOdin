@@ -50,10 +50,10 @@ header {
     align-items: flex-end ;
 
 }
-#content { 
+#content.homepage { 
     height: 100%;
     display: grid;
-    grid-template-rows: auto auto ;
+    grid-template-rows: auto auto min-content ;
     gap: 20px;
 
 
@@ -90,8 +90,8 @@ nav > button {
 .footer{ 
     width: 100%;
 
-    background-color: var(--gray);
-    color: #F3F3F3;
+    background-color: var(--red);
+    color: var(--gold);
     text-align: center;
 
 
@@ -105,6 +105,8 @@ nav > button {
     justify-items:  center;
     align-items: center;
     gap: 20px;
+    margin-top: 100px;
+    margin-bottom: 100px;
 }
 
 .bgimage { 
@@ -142,7 +144,13 @@ nav > button {
 .food > img {
     height: 80%;
     width: 100%;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 
+}
+
+.food:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
 }
 
 .storyDiv { 
@@ -155,7 +163,7 @@ nav > button {
 
 }
 
-.h1 { 
+h1 { 
     text-transform: uppercase;
     font-variant: small-caps;
     font-size: 0.9em;
@@ -212,6 +220,9 @@ img {
     padding-left: 5vw;
     padding-right: 5vw;
     padding-top: 20px;
+    margin-bottom: 100px;
+    margin-top: 50px;
+
 
 }
 
@@ -298,3 +309,62 @@ button {
   border-color: var(--gold);
   transform: scale(1.05);
 }
+
+
+
+#content.menupage { 
+    display: grid;  
+    grid-template-rows: auto  min-content;
+}
+
+
+
+.priceTag { 
+    width: 100%;
+    height: 10%;
+    text-align: center;
+    color: var(--gold) ;
+    font-size: large;
+    font-weight: 800;
+    letter-spacing: -0.3px;
+    padding-top: 2px;
+}
+
+.food > img { 
+    height: 90%;
+}
+
+
+#content.aboutPage { 
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto;
+
+
+}
+
+
+#content.aboutPage h1 { 
+    font-size: 30px;
+}
+
+
+.aboutText { 
+
+    grid-column: 1/2;
+    padding: 20px;
+    
+}
+.chefsNote { 
+
+    grid-column: 2/3;
+    padding: 20px;
+
+}
+.contactInfo  {
+
+    grid-column: 1/3;
+
+}
+
+
