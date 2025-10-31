@@ -8,31 +8,27 @@ import lobster from "./images/lobster.jpeg"
 
 
 let foods = [pasta , duck , beef , ribs , scallops , lobster]
+let foodNames = [
+  "Wild Mushroom Fettuccine in Truffle Cream",
+  "Duck à l’Orange with Roasted Citrus Glaze",
+  "Classic Beef Wellington with Red Wine Jus",
+  "Herb-Crusted Lamb Rack with Garlic Reduction",
+  "Seared Sea Scallops on Cauliflower Purée",
+  "Baked Lobster Thermidor with Gruyère Crust"
+];
+let prices = [28, 42, 55, 49, 39, 62];
+const content = document.querySelector("#content")
 
 export function menuPage() { 
-    const content = document.querySelector("#content")
-
-   const imageContainer = document.createElement("div")
-    imageContainer.classList.add("imgContainer")
-    content.appendChild(imageContainer)
-
-
-
-
-
-    const img = document.createElement("img")
-    img.src = bgimage 
-    img.classList.add("bgimage")
-    imageContainer.appendChild(img)
+    content.className = ""
+    content.classList.add("menupage")
+    
 
 
     const foodContainer = document.createElement("div")
     foodContainer.classList.add("foodContainer")
     content.appendChild(foodContainer)
-    const footer = document.createElement("div")
-    content.appendChild(footer)
-    footer.classList.add("footer")
-    footer.textContent = "made by RezaAlam20"
+
 
 
 
@@ -45,6 +41,10 @@ export function menuPage() {
         let foodimg = document.createElement("img")
         div.append(foodimg)
         foodimg.src = foods[i]
+        let priceTag = document.createElement("div")
+        div.appendChild(priceTag)
+        priceTag.classList.add("priceTag")
+        priceTag.textContent = `${foodNames[i]} - ${prices[i]}$`
 
         
         
@@ -53,7 +53,12 @@ export function menuPage() {
 
 
     }
-    
+    const footer = document.createElement("div")
+    content.appendChild(footer)
+    footer.classList.add("footer")
+    footer.textContent = "made by RezaAlam20"
+
+
 
 
 
